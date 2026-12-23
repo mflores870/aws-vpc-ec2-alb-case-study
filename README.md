@@ -24,7 +24,15 @@ An Application Load Balancer receives web requests and forwards them to healthy 
 
 ## Lab evidence
 
-My lab submission documents a launch template and four EC2 instances. I plan to add sanitized screenshots here after checking them for sensitive information.
+### Launch template
+
+![Successful launch template creation](screenshots/launch-template-success.png)
+
+### EC2 instances
+
+![EC2 instance list with four running instances](screenshots/ec2-instances.png)
+
+The instance list shows four running instances across two Availability Zones. Two status checks were still initializing when I captured it. Account and resource identifiers have been covered.
 
 ## Troubleshooting approach
 
